@@ -50,3 +50,8 @@ function Services() {
             <h3>{service.title}</h3>
             <p>{service.desc}</p>
           </div>
+        ))}
+      </div>
+    </section>
+  );
+}
